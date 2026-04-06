@@ -1,10 +1,27 @@
+import java.util.Scanner;
 public class codeone {
     public static void main(String[] args){
-        int pens = 14, students = 3;
-        int div, rem;
-        div = 14/3;
-        rem = 14%3;
-        System.out.println("The pen per student is "+ div + " and the remaining pen not distribute is "+ rem);
+        double numone;
+        double numtwo;
+        double sum, diff, multiply, divide;
+
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter first number: ");
+        numone = input.nextDouble();
+        System.out.print("Enter second number: ");
+        numtwo = input.nextDouble();
+
+        sum = numone + numtwo;
+        diff = numone - numtwo;
+        multiply = numone * numtwo;
+        divide = numone / numtwo;
+        
+        System.out.println("Addition: "+ sum);
+        System.out.println("Substraction: "+ diff);
+        System.out.println("Multiplication: "+ multiply);
+        System.out.println("Division: "+ divide);
+
+        
     }
     
 }
