@@ -1,25 +1,17 @@
 import java.util.Scanner;
 public class codeone {
     public static void main(String[] args){
-        double numone;
-        double numtwo;
-        double sum, diff, multiply, divide;
-
-        Scanner input = new Scanner(System.in);
-        System.out.print("Enter first number: ");
-        numone = input.nextDouble();
-        System.out.print("Enter second number: ");
-        numtwo = input.nextDouble();
-
-        sum = numone + numtwo;
-        diff = numone - numtwo;
-        multiply = numone * numtwo;
-        divide = numone / numtwo;
-        
-        System.out.println("Addition: "+ sum);
-        System.out.println("Substraction: "+ diff);
-        System.out.println("Multiplication: "+ multiply);
-        System.out.println("Division: "+ divide);
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter base (in cm): ");
+        double base = sc.nextDouble();
+        System.out.print("Enter height (in cm): ");
+        double height = sc.nextDouble();
+        double area_cm = 0.5 * base * height;
+        double base_in = base / 2.54;
+        double height_in = height / 2.54;
+        double area_in = 0.5 * base_in * height_in;
+        System.out.println("The Area of the triangle in sq cm is " + area_cm);
+        System.out.println("The Area of the triangle in sq in is " + area_in);
 
         
     }
