@@ -1,9 +1,10 @@
 public class codeone {
     public static void main(String[] args){
-        double km = 10.8;
-        double miles;
-        miles = 10.8 * 1.6;
-        System.out.println("The distance "+ km +" km in miles is " + miles);
+        int pens = 14, students = 3;
+        int div, rem;
+        div = 14/3;
+        rem = 14%3;
+        System.out.println("The pen per student is "+ div + " and the remaining pen not distribute is "+ rem);
     }
     
 }
