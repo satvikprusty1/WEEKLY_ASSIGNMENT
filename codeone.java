@@ -1,16 +1,18 @@
 import java.util.Scanner;
 public class codeone {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter salary: ");
-        double salary = sc.nextDouble();
-        System.out.print("Enter bonus: ");
-        double bonus = sc.nextDouble();
-        double totalIncome = salary + bonus;
-        System.out.println("The salary is INR " + salary + 
-                           " and bonus is INR " + bonus + 
-                           ". Hence Total Income is INR " + totalIncome);
+        public static  void main(String[] args){
+            Scanner sc = new Scanner(System.in);
+            System.out.print("Enter a number : ");
+            int number = sc.nextInt();
+             if (number % 5 == 0) {
+            System.out.println(number + " is divisible by 5");
+        } else {
+            System.out.println(number + " is not divisible by 5");
+        }
 
+        sc.close();
+        }
         
     }
     
-}
+
