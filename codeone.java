@@ -9,9 +9,9 @@ public class codeone {
             System.out.print("Enter a number3 : ");
             int number3 = sc.nextInt();
 
-            if(number1 < number2 && number1 <number3){
-                System.out.println("yes number is the smallest");
-            }else{System.out.println("NO its not the smallest");}
+            if(number1 > number2 && number1 > number3){
+                System.out.println("yes number is the largest");
+            }else{System.out.println("NO its not the largest");}
                 
     
         sc.close();
